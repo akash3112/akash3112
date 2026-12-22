@@ -1,0 +1,122 @@
+{
+  "identity": {
+    "name": "Akash S",
+    "handle": "0x61k",
+    "role": "Backend Developer · Cybersecurity Enthusiast"
+  },
+  "projects": [
+    {
+      "id": "intersept",
+      "art": "yinyang",
+      "name": "INTERSEPT",
+      "repo": "akash3112/Intercept-CLI",
+      "brief": "Finds leaked secrets in code and GitHub repos.",
+      "chips": [
+        "python",
+        "typer",
+        "fastapi",
+        "sqlite"
+      ]
+    },
+    {
+      "id": "search",
+      "art": "scroll",
+      "name": "Classified Search",
+      "repo": "akash3112/archieve_search-",
+      "brief": "A web CTF built on a search app and admin bot.",
+      "chips": [
+        "node.js",
+        "express",
+        "sqlite",
+        "puppeteer"
+      ]
+    },
+    {
+      "id": "catering",
+      "art": "torii",
+      "name": "Catering Billing",
+      "repo": "",
+      "brief": "",
+      "chips": []
+    },
+    {
+      "id": "billing",
+      "art": "sakura",
+      "name": "Billing for Android",
+      "repo": "akash3112/annapoorani-billing",
+      "brief": "A Flutter billing app for a catering business.",
+      "chips": [
+        "flutter",
+        "dart",
+        "sqflite",
+        "pdf"
+      ]
+    }
+  ],
+  "stack": [
+    {
+      "name": "python",
+      "logo": "python"
+    },
+    {
+      "name": "javascript",
+      "logo": null
+    },
+    {
+      "name": "dart",
+      "logo": null
+    },
+    {
+      "name": "flutter",
+      "logo": null
+    },
+    {
+      "name": "fastapi",
+      "logo": "fastapi"
+    },
+    {
+      "name": "node.js",
+      "logo": null
+    },
+    {
+      "name": "react",
+      "logo": "react"
+    },
+    {
+      "name": "sqlite",
+      "logo": null
+    },
+    {
+      "name": "git",
+      "logo": "git"
+    },
+    {
+      "name": "kali linux",
+      "logo": "kalilinux"
+    }
+  ],
+  "contact": {
+    "github": "https://github.com/akash3112",
+    "linkedin": "https://www.linkedin.com/in/akash-s-862151328",
+    "email": "akash050131@gmail.com"
+  },
+  "field_notes": {
+    "ctf": [
+      {
+        "name": "Writing on Medium",
+        "repo": "medium",
+        "url": "https://medium.com/@akashsampath66",
+        "note": "articles by Akash S",
+        "count": "blog"
+      }
+    ],
+    "builds": [
+      {
+        "name": "0x61k Portfolio",
+        "repo": "akash3112/0x61k",
+        "note": "personal portfolio site",
+        "count": "web"
+      }
+    ]
+  }
+}
